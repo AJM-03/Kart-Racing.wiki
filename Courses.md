@@ -68,8 +68,150 @@ A
 
 
 
+# Beach
+An island with a large volcano, island used to be inhabited by pirates
+
+The volcano can be seen from the hub world as well as from each track in the world
+
+
+
+## B1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+
+## B2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## B3
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+
+## B4 - Magma Mines
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+
+## BB1 - Shipwreck Shore
+**Overview**
+An enclosed lagoon area full of broken shipwrecks. There are a few small islands and some ships can be driven inside
+
+
+**Layout**
+
+
+**References**
+[DKR] Darkwater Beach
+[DKR] Crescent Island
+
+
+
+## BB2 - Melty Mountain
+**Overview**
+Takes place inside the volcano
+
+
+**Layout**
+
+
+**References**
+
+
+
+
 # Snow
 <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/bef105e3-aa4e-4aa5-af1e-fe436fa9456a" />
+
+
+
+## S1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S3
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S4
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## SB1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## SB2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+
+# ???
 
 
 
@@ -132,6 +274,136 @@ A
 
 **References**
 
+
+
+
+# Dragon Mountain
+
+
+
+## M1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## M2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## M3
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## M4
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## MB1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## MB2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+
+# Space
+
+
+
+## S1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S2
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S3
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## S4
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## SB1
+**Overview**
+
+
+**Layout**
+
+
+**References**
+
+
+## SB2
+**Overview**
+
+
+**Layout**
+
+
+**References**
 
 
 
