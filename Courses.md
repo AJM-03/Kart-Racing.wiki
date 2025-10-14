@@ -291,7 +291,18 @@ Takes place inside the volcano
 **References**
 
 
-## M2
+## M2 - Clifftop Kingdom
+**Overview**
+Ruins of an old castle
+
+**Layout**
+
+
+**References**
+[MK8CT] Clifftop Kingdom (https://youtu.be/ebcxpsPGHyU?t=354)
+[CTR] Cortex Castle
+
+## M3 - Crystal Caves
 **Overview**
 
 
@@ -299,19 +310,10 @@ Takes place inside the volcano
 
 
 **References**
+[DKR] Darkmoon Caverns
 
 
-## M3
-**Overview**
-
-
-**Layout**
-
-
-**References**
-
-
-## M4
+## M4 - Floating Fortress
 **Overview**
 
 
