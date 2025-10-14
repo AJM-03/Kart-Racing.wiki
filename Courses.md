@@ -346,7 +346,7 @@ Takes place inside the volcano
 
 
 
-## S1
+## S1 - Lunar Caverns
 **Overview**
 
 
@@ -356,7 +356,7 @@ Takes place inside the volcano
 **References**
 
 
-## S2
+## S2 [Space Station]
 **Overview**
 
 
@@ -386,7 +386,7 @@ Takes place inside the volcano
 **References**
 
 
-## SB1
+## SB1 - Star Station
 **Overview**
 
 
