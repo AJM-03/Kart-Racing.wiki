@@ -38,7 +38,7 @@ A slightly more complex layout with a section that forces players to drive into 
 **References**
 
 
-## F3
+## F3 - Fossil Falls
 **Overview**  
 Flight is not required but is highly advantageous. A lot of pickups and alternate routes will only be accessible this way.
 
@@ -49,7 +49,7 @@ Flight is not required but is highly advantageous. A lot of pickups and alternat
 **References**
 
 
-## F4
+## F4 - Riverside Ruins
 **Overview**  
 A test for the player combining all 3 driving styles that they have learnt.
 
@@ -83,13 +83,23 @@ A test for the player combining all 3 driving styles that they have learnt.
 
 
 # Beach
-An island with a large volcano, island used to be inhabited by pirates
+An island with a large volcano, the island used to be inhabited by pirates but is now haunted by them. The first track is bright and sunny but each course gets progressively darker as it gets closer to the centre of the island.
 
-The volcano can be seen from the hub world as well as from each track in the world
+The volcano can be seen from the hub world as well as from each track in the world as each course is placed around the outside of the island.
 
 
+## B1 [Bay]
+**Overview**
+A boat focused course
 
-## B1
+**Layout**
+
+
+**References**
+[DKR] Whale Bay
+
+
+## B2 - Craggy Cliffs
 **Overview**
 
 
@@ -97,22 +107,13 @@ The volcano can be seen from the hub world as well as from each track in the wor
 
 
 **References**
+[DKR] Pirate Lagoon
+[DKR] Treasure Caves
 
 
-
-## B2
+## B3 [Haunted Forest]
 **Overview**
-
-
-**Layout**
-
-
-**References**
-
-
-## B3
-**Overview**
-
+A haunted forest, marsh
 
 **Layout**
 
@@ -123,19 +124,20 @@ The volcano can be seen from the hub world as well as from each track in the wor
 
 ## B4 - Magma Mines
 **Overview**
-
+Inside the volcano, lava everywhere, narrow corridors and a large shipwreck set piece
 
 **Layout**
 
 
 **References**
+[DKR] Hot Top Volcano
+[BAR] Inferno Isle
 
 
 
 ## BB1 - Shipwreck Shore
 **Overview**
 An enclosed lagoon area full of broken shipwrecks. There are a few small islands and some ships can be driven inside
-
 
 **Layout**
 
@@ -150,12 +152,11 @@ An enclosed lagoon area full of broken shipwrecks. There are a few small islands
 **Overview**
 Takes place inside the volcano
 
-
 **Layout**
-
+Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There are two of these rings stacked on top of each other and some narrow paths that connect the two.
 
 **References**
-
+[MK64] Big Donut
 
 
 
@@ -315,6 +316,7 @@ Ruins of an old castle
 **References**
 [MK8CT] Clifftop Kingdom (https://youtu.be/ebcxpsPGHyU?t=354)
 [CTR] Cortex Castle
+
 
 ## M3 - Crystal Caves
 **Overview**
