@@ -1,9 +1,9 @@
-A
+Courses in the game are separated between different themed worlds. Each world will have 4 tracks and 2 battle courses
 
 
 
 # Forest
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/b200a2d5-433c-4b8e-85f4-c2360b622b4a" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b200a2d5-433c-4b8e-85f4-c2360b622b4a" />
 
 
 ## F1
