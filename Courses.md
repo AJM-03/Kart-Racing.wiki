@@ -3,11 +3,22 @@ Courses in the game are separated between different themed worlds. Each world wi
 
 
 # Forest
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b200a2d5-433c-4b8e-85f4-c2360b622b4a" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b200a2d5-433c-4b8e-85f4-c2360b622b4a" />  
+
+The first world in the game, courses will be fairly simple and will introduce the different driving styles one at a time while still being fun for more experienced players.
+Themes explored could include:
+- Plains
+- Village
+- Haunted Forest
+- Haunted Mansion
+- Dinosaurs / Fossils
+- Waterfalls
+- Temples
 
 
 ## F1
-**Overview**
+**Overview**  
+A simple layout with no required boat or plane sections.
 
 
 **Layout**
@@ -17,7 +28,8 @@ Courses in the game are separated between different themed worlds. Each world wi
 
 
 ## F2
-**Overview**
+**Overview**  
+A slightly more complex layout with a section that forces players to drive into the water and discover the transforming mechanic.
 
 
 **Layout**
@@ -27,7 +39,8 @@ Courses in the game are separated between different themed worlds. Each world wi
 
 
 ## F3
-**Overview**
+**Overview**  
+Flight is not required but is highly advantageous. A lot of pickups and alternate routes will only be accessible this way.
 
 
 **Layout**
@@ -37,7 +50,8 @@ Courses in the game are separated between different themed worlds. Each world wi
 
 
 ## F4
-**Overview**
+**Overview**  
+A test for the player combining all 3 driving styles that they have learnt.
 
 
 **Layout**
@@ -146,7 +160,7 @@ Takes place inside the volcano
 
 
 # Snow
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/bef105e3-aa4e-4aa5-af1e-fe436fa9456a" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/bef105e3-aa4e-4aa5-af1e-fe436fa9456a" />
 
 
 
