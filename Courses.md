@@ -6,14 +6,8 @@ Courses in the game are separated between different themed worlds. Each world wi
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b200a2d5-433c-4b8e-85f4-c2360b622b4a" />  
 
 The first world in the game, courses will be fairly simple and will introduce the different driving styles one at a time while still being fun for more experienced players.
-Themes explored could include:
-- Plains
-- Village
-- Haunted Forest
-- Haunted Mansion
-- Dinosaurs / Fossils
-- Waterfalls
-- Temples
+
+The general idea of the world is that [DKR] Dino Domain has been regrowing. All of the dinosaurs are now fossils, the area is full of trees and greenery and most of the old ruins are still standing.
 
 
 ## F1 [Ravine]
@@ -27,7 +21,7 @@ A simple layout with no required boat or plane sections.
 **References**
 
 
-## F2
+## F2 - Clearwater Lake
 **Overview**  
 A slightly more complex layout with a section that forces players to drive into the water and discover the transforming mechanic.
 
@@ -44,6 +38,7 @@ Flight is not required but is highly advantageous. A lot of pickups and alternat
 
 
 **Layout**
+Drive along a river and then off of a large waterfall
 
 
 **References**
