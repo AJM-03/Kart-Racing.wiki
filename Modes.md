@@ -16,6 +16,7 @@ The lobby host will create and setup the room by filling in all of the options l
 People joining already created rooms can view a list of them and decide which one to join based on things like the game mode and ping.
 
 # Adventure Mode
+Adventure Mode Page
 
 
 # Race
