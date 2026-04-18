@@ -9,6 +9,9 @@ The first world in the game, courses will be fairly simple and will introduce th
 
 The general idea of the world is that [DKR] Dino Domain has been regrowing. All of the dinosaurs are now fossils, the area is full of trees and greenery and most of the old ruins are still standing.
 
+Sawmill
+Treetop village
+
 
 ## F1 [Ravine]
 **Overview**  
@@ -160,7 +163,7 @@ Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There ar
 
 
 
-## S1
+## S1 - Penguin heights
 **Overview**
 
 
