@@ -38,11 +38,11 @@ A slightly more complex layout with a section that forces players to drive into 
 
 
 ## F3 - Fossil Falls
-**Overview**  
+**Overview**    
 Flight is not required but is highly advantageous. A lot of pickups and alternate routes will only be accessible this way.
 
 
-**Layout**
+**Layout**  
 Drive along a river and then off of a large waterfall
 
 
@@ -50,7 +50,7 @@ Drive along a river and then off of a large waterfall
 
 
 ## F4 - 
-**Overview**  
+**Overview**    
 A test for the player combining all 3 driving styles that they have learnt.
 
 
@@ -82,20 +82,20 @@ A test for the player combining all 3 driving styles that they have learnt.
 
 
 
-# Beach
+# Beach  
 An island with a large volcano, the island used to be inhabited by pirates but is now haunted by them. The first track is bright and sunny but each course gets progressively darker as it gets closer to the centre of the island.
 
 The volcano can be seen from the hub world as well as from each track in the world as each course is placed around the outside of the island.
 
 
 ## B1 [Bay]
-**Overview**
+**Overview**  
 A boat focused course
 
 **Layout**
 
 
-**References**
+**References**  
 [DKR] Whale Bay
 
 
@@ -106,13 +106,13 @@ A boat focused course
 **Layout**
 
 
-**References**
+**References**  
 [DKR] Pirate Lagoon
 [DKR] Treasure Caves
 
 
 ## B3 [Haunted Forest]
-**Overview**
+**Overview**  
 A haunted forest, marsh
 
 **Layout**
@@ -123,39 +123,39 @@ A haunted forest, marsh
 
 
 ## B4 - Magma Mines
-**Overview**
+**Overview**  
 Inside the volcano, lava everywhere, narrow corridors and a large shipwreck set piece. Lava rises slightly each lap to change which areas you can access.
 
 **Layout**
 
 
-**References**
+**References**  
 [DKR] Hot Top Volcano
 [BAR] Inferno Isle
 
 
 
 ## BB1 - Shipwreck Shore
-**Overview**
+**Overview**  
 An enclosed lagoon area full of broken shipwrecks. There are a few small islands and some ships can be driven inside
 
 **Layout**
 
 
-**References**
+**References**  
 [DKR] Darkwater Beach
 [DKR] Crescent Island
 
 
 
 ## BB2 - Melty Mountain
-**Overview**
+**Overview**  
 Takes place inside the volcano
 
-**Layout**
+**Layout**  
 Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There are two of these rings stacked on top of each other and some narrow paths that connect the two.
 
-**References**
+**References**  
 [MK64] Big Donut
 
 
@@ -165,7 +165,7 @@ Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There ar
 
 
 
-## S1 - Penguin heights
+## S1 - Penguin Heights
 **Overview**
 
 
@@ -196,7 +196,7 @@ Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There ar
 
 
 ## S4 [Frozen Factory]
-**Overview**
+**Overview**  
 A factory in the snow
 A heater is turned on at the end of the first lap that melts some of the frozen components, conveyers will start to move and cog obstacles will turn.
 
