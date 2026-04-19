@@ -9,7 +9,10 @@ The final track in each world would be an adaptive track like the ones seen in [
 
 The first world in the game, courses will be fairly simple and will introduce the different driving styles one at a time while still being fun for more experienced players.
 
-The general idea of the world is that [DKR] Dino Domain has been regrowing. All of the dinosaurs are now fossils, the area is full of trees and greenery and most of the old ruins are still standing.
+The general idea of the world is that [DKR] Dino Domain has been regrowing. All of the dinosaurs are now fossils, the area is full of trees and greenery and most of the old ruins are still standing.  
+
+<img width="600" height="300" alt="Ancient Lake Remake" src="https://github.com/user-attachments/assets/61d070d7-96ac-4ab9-81e5-c7c6f582034d" />  
+
 
 Sawmill
 Treetop village
