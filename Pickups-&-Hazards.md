@@ -28,4 +28,4 @@ A broken part of a token that appears in certain modes. The player must collect 
 
 # Track Elements
 ## Zipper
-A small panel on the floor that will boost the player ahead on contact. These are permanent parts of the track and are not consumable, the player must try to learn the locations of all of these in order to master the tracks.
+A small panel on the floor that will boost the player ahead on contact. These are permanent parts of the track and are not consumable, the player must try to learn the locations of all of these in order to master the tracks. There are two variations, ground and ring zippers, planes are unable to interact with ground zippers.
