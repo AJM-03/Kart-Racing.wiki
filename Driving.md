@@ -15,7 +15,7 @@ Planes cannot fly through thick smoke or waterfalls, it will push them down, mak
 
 # Transformations
 
-The player can switch into and out of plane more by tapping a button. Car or boat will simply depend on the surface that you are driving on.
+The player can switch into and out of plane more by tapping a button. Car or boat will simply depend on the surface that you are driving on, boat surfaces would include things like: water, lava, swamp, sand and mud.
 
 
 ## Transform Boost
