@@ -1,0 +1,1 @@
+Networking in the game will be using Photon Fusion 2 with Host Mode.
