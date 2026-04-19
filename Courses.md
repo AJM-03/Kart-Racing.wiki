@@ -204,6 +204,8 @@ A heater is turned on at the end of the first lap that melts some of the frozen 
 
 
 **References**
+[CTGP] Fiery Factory Fading Frost
+[CTRNF] Assembly Lane
 
 
 ## SB1
