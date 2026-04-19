@@ -12,7 +12,7 @@ Other major inspirations include:
 Whenever I mention or reference another game, I will likely use an abbreviation within square brackets []. This section will tell you what all of those refer to.
 
 * [DKR] Diddy Kong Racing (N64, 1997)
-* [DKRDS] Diddy Kong Racing DS (NDS, 2007)
+* [DKRDS] Diddy Kong Racing DS (DS, 2007)
 
 * [SMK] Super Mario Kart (SNES, 1992)
 * [MK64] Mario Kart 64 (N64, 1996)
