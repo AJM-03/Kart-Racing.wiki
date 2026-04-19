@@ -19,6 +19,9 @@ People joining already created rooms can view a list of them and decide which on
 Adventure Mode Page
 
 
+# Mirror
+Standard and an unlockable Mirror option will be available for all modes. Mirror mode also acts as a harder difficulty with more challenging AI and different pickup placements.
+
 # Race
 A standard race around the track. The player must complete 3 laps and come in 1st place.
 
@@ -27,6 +30,12 @@ Collect 6 token shards and win the race. The shards are hidden around the track 
 
 ## Elimination
 Every 30 seconds a player is eliminated from the race. Keep driving until you are the last person standing.
+
+## Reverse Race
+The track is changed slightly for the players to all race around the course backwards.
+
+## Single Vehicle Race
+Players are forced to stay in one vehicle type for the whole race, courses might require changes to accommodate this such as flooding the course.
 
 
 
@@ -50,4 +59,4 @@ Play 4 consecutive races and gain points based on your position in each one. Hav
 Race 3 laps around the track on your own to try and set a new record. Tokens and a few blue tokens will be scattered around the track. You can race ghosts of different record times.
 
 # Party
-Play a sequence of random events spanning all game modes, gaining points in each one like a trophy race.
+Play a sequence of random events spanning all game modes, gaining points in each one like a trophy race. There is a scoreboard similar to Boomerang-Fu and the host is given options for things like game length and difficulty.
