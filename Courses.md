@@ -1,4 +1,6 @@
-Courses in the game are separated between different themed worlds. Each world will have 4 tracks and 2 battle courses
+Courses in the game are separated between different themed worlds. Each world will have 4 tracks and 2 battle courses which are all relatively connected in that they exist next to each other. The player can see landmarks from other courses from tracks and the hub world and some tracks could potentially cross back over places a track already visited.
+
+The final track in each world would be an adaptive track like the ones seen in [SASRT]. The track would change slightly each lap in order to tell a bit of a story.
 
 
 
@@ -15,7 +17,7 @@ Treetop village
 
 ## F1 [Ravine]
 **Overview**  
-A simple layout with no required boat or plane sections.
+A simple layout with no required boat or plane sections. There is some water that the player will realise they can use when returning to the track.
 
 
 **Layout**
@@ -24,9 +26,9 @@ A simple layout with no required boat or plane sections.
 **References**
 
 
-## F2 - Clearwater Lake
+## F2 - Riverside Ruins
 **Overview**  
-A slightly more complex layout with a section that forces players to drive into the water and discover the transforming mechanic.
+A slightly more complex layout with a section that forces players to drive into the water and discover the transforming mechanic. There a small plane section that the player will realise they can use when returning to the track.
 
 
 **Layout**
@@ -47,7 +49,7 @@ Drive along a river and then off of a large waterfall
 **References**
 
 
-## F4 - Riverside Ruins
+## F4 - 
 **Overview**  
 A test for the player combining all 3 driving styles that they have learnt.
 
@@ -58,7 +60,7 @@ A test for the player combining all 3 driving styles that they have learnt.
 **References**
 
 
-## FB1
+## FB1 - Clearwater Lake
 **Overview**
 
 
@@ -122,7 +124,7 @@ A haunted forest, marsh
 
 ## B4 - Magma Mines
 **Overview**
-Inside the volcano, lava everywhere, narrow corridors and a large shipwreck set piece
+Inside the volcano, lava everywhere, narrow corridors and a large shipwreck set piece. Lava rises slightly each lap to change which areas you can access.
 
 **Layout**
 
@@ -193,9 +195,10 @@ Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There ar
 **References**
 
 
-## S4
+## S4 [Frozen Factory]
 **Overview**
-
+A factory in the snow
+A heater is turned on at the end of the first lap that melts some of the frozen components, conveyers will start to move and cog obstacles will turn.
 
 **Layout**
 
