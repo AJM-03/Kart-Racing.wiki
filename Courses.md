@@ -60,7 +60,8 @@ A test for the player combining all 3 driving styles that they have learnt.
 **Layout**
 
 
-**References**
+**References**  
+[CTGP] Shy Guy Lumber Co.
 
 
 ## FB1 - Clearwater Lake
@@ -188,14 +189,15 @@ Sort of a [MK64] Big Donut style ring with the shipwreck in the centre. There ar
 **References**
 
 
-## S3
+## S3 [Ice Castle]
 **Overview**
 
 
 **Layout**
 
 
-**References**
+**References**  
+[CTGP] Blizzard's Rise
 
 
 ## S4 [Frozen Factory]
