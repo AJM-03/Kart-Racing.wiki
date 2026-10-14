@@ -12,6 +12,9 @@ The hub could feature a few simple puzzles such as finding a secret entrance int
 
 <img width="500" height="282" alt="image" src="https://github.com/user-attachments/assets/4408e0c7-d6ad-4f83-aa59-c24f00536b04" />
 
+<img width="1277" height="727" alt="image" src="https://github.com/user-attachments/assets/7a4f754a-ac55-494d-a6c2-cad6a9a47c76" />
+
+
 
 
 
