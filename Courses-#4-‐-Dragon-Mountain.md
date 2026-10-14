@@ -26,10 +26,12 @@ Ruins of an old castle
 
 ## M3 - Crystal Caves
 **Overview**
-
+A race through the mines where the kingdom gathers the magic crystals with floating properties. This gets revealed to the player over the course of the lap with different crystals and platforms floating. Coloured Darkmoon Caverns esque lighting illuminates the caves as the crystals glow and there are some tight minecart track segments
 
 **Layout**
-
+- Floating objects as plane obstacles
+- Tight minecart track hallways
+- Turn that takes you outside the mountain into daylight for a second
 
 **References**
 [DKR] Darkmoon Caverns
