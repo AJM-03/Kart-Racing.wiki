@@ -2,7 +2,7 @@ The setup for adventure mode is very similar to DKR. The player completes races 
 
 
 # The Hub World
-The hub is a combination of DKR and CTR's hubs. There will be a central main area that the player can drive around with smaller hubs branching out from that. These smaller world hubs are not completely separated areas and will be seamlessly transitioned between
+The hub is a combination of DKR's hub and Peach's Castle from Super Mario 64. There will be a central main area that the player can drive around with smaller hubs branching out from that. These smaller world hubs are not completely separated areas and will be seamlessly transitioned between
 
 
 
